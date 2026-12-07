@@ -2,6 +2,8 @@
 
 A single-page interactive editorial storefront for **Lumen & Wick**, built around a fixed full-screen stage with a timed opening sequence, scroll-linked choreography, interactive brand chapters (**Our Story**, **Products**, **Sustainability**), and a slide-over **Ritual Bag**.
 
+<img width="1897" height="889" alt="image" src="https://github.com/user-attachments/assets/37219241-cfee-4598-b2a0-e2067023aa57" />
+
 ---
 
 ## Experience & Interactive States
